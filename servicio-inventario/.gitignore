@@ -1,0 +1,58 @@
+# Maven
+target/
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.class
+*.classpath
+.project
+.settings/
+.springBeans
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# Spring Boot
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Package Files
+!/mvn/wrapper/maven-wrapper.jar
+
+# Virtual machine system files
+.vmx
+
+# IntelliJ
+out/
+*.iws
+
+# Eclipse
+bin/
+.classpath
+.project
+.settings
+
+# Gradle
+build/
+.gradle
+.gradle/

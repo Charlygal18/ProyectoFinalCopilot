@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  servicio-inventario:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: servicio-inventario-prod
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_APPLICATION_NAME=servicio-inventario
+      - SERVER_PORT=8080
+      - SERVER_SERVLET_CONTEXT_PATH=/api
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/users"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - inventario-network
+    restart: unless-stopped
+
+  servicio-inventario-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: servicio-inventario-dev
+    ports:
+      - "8081:8080"
+    volumes:
+      - .:/workspace
+    environment:
+      - SPRING_APPLICATION_NAME=servicio-inventario-dev
+      - SERVER_PORT=8080
+      - SERVER_SERVLET_CONTEXT_PATH=/api
+    networks:
+      - inventario-network
+    restart: unless-stopped
+
+networks:
+  inventario-network:
+    driver: bridge

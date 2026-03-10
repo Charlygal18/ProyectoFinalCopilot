@@ -1,0 +1,19 @@
+# Dockerfile para desarrollo (sin multi-etapa, más rápido para desarrollo)
+FROM maven:3.9-eclipse-temurin-17-alpine
+
+LABEL maintainer="Proyecto Spring Boot"
+LABEL description="Contenedor de desarrollo del servicio-inventario"
+
+WORKDIR /workspace
+
+# Copiar archivos del proyecto
+COPY . .
+
+# Descargar dependencias
+RUN mvn dependency:go-offline
+
+# Puerto por defecto
+EXPOSE 8080
+
+# Ejecutar en modo desarrollo con Maven
+CMD ["mvn", "spring-boot:run"]

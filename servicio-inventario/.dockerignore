@@ -1,0 +1,35 @@
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+target/
+.classpath
+.project
+.settings
+.springBeans
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Git
+.git
+.gitignore
+
+# Maven
+.mvn/
+
+# Gradle
+build/
+.gradle/
+
+# Otros
+logs/
+*.log
