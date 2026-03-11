@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proyecto Móvil</string>
+    <string name="welcome_message">¡Bienvenido a Proyecto Móvil!</string>
+    <string name="app_description">Este es un proyecto esqueleto de una aplicación Android hecha con Kotlin</string>
+    <string name="btn_get_started">Ver Noticias</string>
+    
+    <!-- Error messages -->
+    <string name="error_generic">Ha ocurrido un error</string>
+    <string name="error_network">Error de conexión a la red</string>
+    <string name="error_loading">Error al cargar los datos</string>
+    
+    <!-- Success messages -->
+    <string name="success_operation">Operación completada exitosamente</string>
+</resources>

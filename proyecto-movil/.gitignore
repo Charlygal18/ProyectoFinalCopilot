@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.idea/
+*.iml
+.cxx/
+
+# IntelliJ
+*.ipr
+*.iws
+*.iml
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you've created
+.vscode/
+out/
+
+# Kotlin
+out/
+
+# misc
+*.apk
+*.ap_
+*.dex
+*.class
+
+# files for the dex VM
+*.dex
+
+# Java files from the SDK (uncomment if not needed in version control)
+*.jar
